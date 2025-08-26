@@ -1,0 +1,16 @@
+.main{
+    color:red;
+    
+    h2{
+        background-color: pink;
+    }
+}
+*{
+    background-color: lightblue;
+}
+h2{
+    color:blueviolet;
+}
+.education{
+    color:chocolate;
+}
